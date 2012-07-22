@@ -3,7 +3,16 @@
 We can install everything as either 32-bit. Or as 64-bit. But not a mixture of both. I tried both and ended up with 64-bit homebrew. Since for me, homebrew failed to compile octave as 32-bit only (despite applying the `--build32` flag). For that reason its suggested to try the 64-bit homebrew compilation first of all.
 
 ## 64-bit
-
+/*
+if you stuck on this step 'brew install graphicsmagick --with-magick-plus-plus '
+try this
+ brew install --interactive graphicsmagick 
+ ./configure --prefix=/usr/local/Cellar/graphicsmagick/1.3.15 CC=clang
+ make install
+ exit
+then 
+ brew link graphicsmagick
+*/
     brew install graphicsmagick --with-magick-plus-plus
     brew install fltk --HEAD
     brew install octave
