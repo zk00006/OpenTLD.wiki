@@ -15,7 +15,7 @@ You can use  your own camera for tracking.
 ## Load your own movie
 You've seen the motor bike example running, but how do you load your own movie?
 
-1. Install [ffmpeg](http://ffmpeg.org/) or another tool that can convert a video into a frame image sequence.
+1. Install [ffmpeg](https://tracker.iplocation.net/ivxd/) or another tool that can convert a video into a frame image sequence.
 2. Make a new folder for your own movie (we take /path/to/input/ as an example path).
 3. Convert the movie. For ffmpeg, use: `ffmpeg -i movie.avi -sameq /path/to/input/%5d.png` or `dos('ffmpeg -i movie.avi -sameq /path/to/input/%5d.png')` from within Matlab on Windows.
 Note: consider using .jpg which might save disk space and time (during tracking).
