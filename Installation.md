@@ -2,6 +2,7 @@
 
 **Windows7 x 32bits:**
 
+[Download](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)
 Tested on: Matlab R2010a, MS Visual Studio 2010, Windows 7 (32-bit), OpenCV2.2. 
 
 You will need some extension toolboxes for Matlab, see below.
