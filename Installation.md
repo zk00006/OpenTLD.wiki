@@ -81,7 +81,7 @@ VS2010 x 64
 
 Matlab R2010a patched to work with Visual studio 2010 
 
-Patch download link: http://www.mathworks.com/support/solutions/en/data/1-D5W493/?solution=1-D5W493
+Patch download link: [http://www.mathworks.com/support/solutions/en/data/1-D5W493/?solution=1-D5W493](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
 
 Visual Studio 2010
 
