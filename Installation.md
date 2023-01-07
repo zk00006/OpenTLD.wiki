@@ -2,7 +2,7 @@
 
 **Windows7 x 32bits:**
 
-[Download](https://iplogger.com/2A7g28)
+[Download](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
 Tested on: Matlab R2010a, MS Visual Studio 2010, Windows 7 (32-bit), OpenCV2.2. 
 
 You will need some extension toolboxes for Matlab, see below.
